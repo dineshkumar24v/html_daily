@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+</head>
+<body>
+
+  <form action="login.html">
+    <center>
+      <br><br>
+    <div style="background-color: rgb(169, 169, 251);; width: 65vh; box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset; border-radius: 55px;">
+     <br>
+      <h2>Create a new account</h2>
+      <hr>
+    <br>
+      <label for="e1"></label>
+      <input type="text" placeholder="First name" required id="e1" style="width: 200px; height: 30px; border-radius: 20px; border: none; "><br><br>
+      <label for="e2"></label>
+      <input type="text" placeholder="Surname" required id="e2" style="width: 200px; height: 30px; border-radius: 20px; border: none;"><br><br>
+      <label for="e3">Date of birth</label>
+      <input type="date" id="e3" required style="width: 120px; height: 30px; border-radius: 20px; border: none; text-align: center;"><br><br>
+      <label for="">Gender:</label>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female" required>
+      <label for="female">Female</label><br><br>
+
+      <label for="email"></label>
+      <input type="email" placeholder="email address" pattern="[a-z0-9._]+@[a-z]+\.[a-z]{2,4}" title="Username must contain letters and numbers only, and be at least 3 characters long" id="email" required style="width: 200px; height: 30px; border-radius: 20px; border: none;"><br><br>
+
+      <label for="password"></label>
+      <input type="password" placeholder="New Password" id="password" Pattern="[A-Za-z!@#$%^&*0-9]{8,}" title="At least 8 characters long, consisting of uppercase, lowercase, special characters, and digits" required style="width: 200px; height: 30px; border-radius: 20px; border: none;"><br><br><br>
+
+        <input type="submit" value="Sign Up" required style="background-color: #0883fe; color: white; font-weight: 700; height: 32px; width: 130px; padding: 5px; border-radius: 15px; cursor: pointer; border: none;" formaction="login.html">
+  
+      <br><br>
+      
+      <a href="login.html" style="color: rgb(15, 52, 239); text-decoration: none;">Already have an account? Sign in</a><br><br>
+    </div>
+  </center>
+</form>
+  
+<!-- footer----- -->
+  <footer>
+    <br>
+    <hr style="width: 75%;">
+  </footer>
+
+
+</body>
+</html>
